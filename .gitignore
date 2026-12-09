@@ -1,0 +1,26 @@
+.DS_Store
+**/.DS_Store
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+.env
+
+# Restricted inputs and locally derived artifacts (never commit)
+/data/input/
+/data/processed/real_*
+/outputs/eval/real_*
+/data/priors/prior.json
+/data/priors/top100_icd9.csv
+/outputs/eval/reruns/
+
+# Local cohorts, derived outputs and historical deliverables
+/data/processed/
+/outputs/
+/presentation/
+/src/generation/pipeline.ipynb
