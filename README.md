@@ -108,7 +108,7 @@ GitHub Actions runs the same suite. No LLM API key or patient data is required f
 
 This research repository contains the implementation and evaluation framework. Patient-level data, historical experimental datasets and original evaluation outputs are not included.
 
-Experiments involving MIMIC require authorized access and compliance with the applicable data use agreement and [PhysioNet guidance](https://physionet.org/news/post/llm-responsible-use/). The original numerical experiments have not been rerun with the current implementation; permissions for redistribution of team materials and research derivatives remain subject to review.
+Experiments involving MIMIC require authorized access and compliance with the applicable data use agreement and [PhysioNet guidance](https://physionet.org/news/post/llm-responsible-use/). The original numerical experiments have not been rerun with the current implementation.
 
 ## Documentation
 

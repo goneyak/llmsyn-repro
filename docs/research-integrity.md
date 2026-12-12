@@ -22,6 +22,4 @@ The dependency ranges support the current test environment rather than recreatin
 
 Keep restricted source data and derivatives in authorized local storage, outside public version control and unapproved external services. Consult the applicable data use agreement and [PhysioNet guidance](https://physionet.org/news/post/llm-responsible-use/) before processing or sharing research inputs and outputs.
 
-The independent code-only history does not establish redistribution permission for shared code, prompt templates or research derivatives, or remove previously distributed copies. Redistribution clearance, historical exposure and archive retention permissions remain unverified. Software test success does not establish these permissions.
-
 For further research, preserve the original results and separately version corrected analyses using authorized local inputs.
