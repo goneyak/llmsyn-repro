@@ -7,6 +7,15 @@ A two-person reproduction study of LLMSYN, investigating how demographic prompt 
 **Georgia Tech · CSE 6250: Big Data Analytics in Healthcare · November 2025**  
 Original study: [Hao, He & Ho (2024), LLMSYN](https://proceedings.mlr.press/v252/hao24a.html).
 
+## Study at a glance
+
+| Prompt variants | Prediction tasks | Utility repetitions |
+| ---: | ---: | ---: |
+| **3** | **2** | **10 seeds** |
+| Full, prior, base | Mortality and respiratory diagnosis | Real-only, synthetic-only and augmentation |
+
+The study examines the trade-off between demographic fidelity and downstream predictive utility across synthetic cohorts.
+
 ## Research question
 
 How do demographic frequency targets and vocabulary constraints influence the predictive utility and distributional similarity of synthetic inpatient records?
@@ -37,7 +46,7 @@ The original experiments highlighted a distinction between matching individual d
 - **Statistical fidelity:** the full-prior variant had a lower mean marginal KS statistic than the base variant under the original evaluation protocol, but higher MMD² for all three evaluated clinical-code pairs.
 - **Reproduction:** we reconstructed the generation and evaluation workflow, with differences in sample size, prompts and grounding sources relative to the published study.
 
-These findings are from the original reproduction experiments. The historical encoding and split limitations, and the scope of subsequent engineering verification, are documented in the [methodology notes](docs/research-integrity.md). Historical numerical results have not been independently reproduced using the current implementation.
+These are findings from the 2025 reproduction study. See [methodology and reproducibility](docs/research-integrity.md) for the historical evaluation protocol and later software verification.
 
 ## Architecture
 
@@ -99,7 +108,7 @@ GitHub Actions runs the same suite. No LLM API key or patient data is required f
 
 This research repository contains the implementation and evaluation framework. Patient-level data, historical experimental datasets and original evaluation outputs are not included.
 
-Experiments involving MIMIC require authorized access and compliance with the applicable data use agreement and [PhysioNet guidance](https://physionet.org/news/post/llm-responsible-use/).
+Experiments involving MIMIC require authorized access and compliance with the applicable data use agreement and [PhysioNet guidance](https://physionet.org/news/post/llm-responsible-use/). The original numerical experiments have not been rerun with the current implementation; permissions for redistribution of team materials and research derivatives remain subject to review.
 
 ## Documentation
 
